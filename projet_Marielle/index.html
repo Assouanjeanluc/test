@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Page Vitrine - Exemple</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      line-height: 1.6;
+    }
+    header {
+      background: #1e3a8a;
+      color: #fff;
+      padding: 30px;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2.5em;
+    }
+    header p {
+      margin: 10px 0 0;
+    }
+    nav {
+      background: #0f172a;
+      padding: 10px;
+      text-align: center;
+    }
+    nav a {
+      color: #fff;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    nav a:hover {
+      text-decoration: underline;
+    }
+    section {
+      padding: 40px 20px;
+      max-width: 900px;
+      margin: auto;
+    }
+    .services, .portfolio {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      border: 1px solid #ddd;
+      padding: 20px;
+      border-radius: 10px;
+      text-align: center;
+      background: #f9fafb;
+    }
+    footer {
+      background: #1e3a8a;
+      color: #fff;
+      text-align: center;
+      padding: 20px;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- En-tête -->
+  <header>
+    <h1>La Main d'Emmanuelle</h1>
+    <p>Esthéticienne-coiffeuse</p>
+  </header>
+
+  <!-- Navigation -->
+  <nav>
+    <a href="#about">À propos</a>
+    <a href="#services">Services</a>
+    <a href="#portfolio">Portfolio</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <!-- Section À propos -->
+  <section id="about">
+    <h2>À propos de moi</h2>
+    <p>
+      Esthéticienne-coiffeuse passionnée, je mets mon sens du détail, ma créativité et mon expertise au service du bien-être et de la beauté globale.
+    </p>
+  </section>
+
+  <!-- Section Services -->
+  <section id="services">
+    <h2>Mes Services</h2>
+    <div class="services">
+      <div class="card">
+        <h3>Make-Up</h3>
+        <img src="./image/affichemake-up.jpg" alt="affiche_make-up" width="160px" height="160px">
+        <p>Sublimez votre visage avec élégance et professionnalisme.</p>
+      </div>
+      <div class="card">
+        <h3>Coiffure</h3>
+        <img src="./image/affichecoiffure.jpg" alt="affiche_make-up" width="160px" height="160px">
+        <p>Sublimez votre chevelure avec savoir-faire et délicatesse</p>
+      </div>
+      <div class="card">
+        <h3>Onglerie</h3>
+        <img src="./image/afficheongle.jpg" alt="affiche_make-up" width="160px" height="160px">
+        <p>Un soin minutieux pour des ongles impeccables et pleins de personnalité.</p>
+      </div>
+      <div class="card">
+        <h3>Soins de visage et corps</h3>
+        <img src="./image/soin_de_corps.png" alt="affiche_make-up" width="160px" height="160px">
+        <p>offrez à votre peau un moment de douceur, revitalisation et bien-être total.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section Portfolio -->
+  <section id="portfolio">
+    <h2>Portfolio</h2>
+    <div class="portfolio">
+      <div class="card">
+        <h3><a href="Portfolio.html">Projet Make-Up</a></h3>
+        <p></p>
+      </div>
+      <div class="card">
+        <h3><a href="Portfolio.html">Projet Coiffure</a></h3>
+        <p></p>
+      </div>
+      <div class="card">
+        <h3><a href="Portfolio.html">Projet Onglerie</a></h3>
+        <p></p>
+      </div>
+      <div class="card">
+        <h3><a href="Portfolio.html">Projet Soins de visage et corps</a></h3>
+        <p></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section Contact -->
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>📧 Email : <a href="mailto:Emmabeauty@.com">Emmabeauty@.com</a></p>
+    <p>📱 Téléphone : +225 0141318941 / +225 0749076267</p>
+  </section>
+
+  <!-- Pied de page -->
+  <footer>
+    <p>&copy; La Main d'Emmanuelle - Tous droits réservés</p>
+  </footer>
+
+</body>
+</html>
+
+	
